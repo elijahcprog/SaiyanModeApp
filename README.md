@@ -202,7 +202,3 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 **Elijah C**
 Computer Science Student | Android Developer
 Focus: Mobile development, AI systems, and cybersecurity
-
-* make this **more “FAANG-level” polished (shorter, sharper, recruiter-optimized)**
-* or convert it into a **GitHub profile README with badges, screenshots, and GIF demo sections**
-* or generate a **release-ready version with CI/CD + GitHub Actions section**
