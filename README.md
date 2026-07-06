@@ -134,5 +134,7 @@ MIT — free to use, modify, and distribute.
 ## Author
 
 **Elijah C**
-Computer Science Student · Android Developer
-Focus: mobile development, AI systems, cybersecurity
+
+Computer Science Student | Software Developer
+
+Focus: Mobile development, AI Systems, Cybersecurity
