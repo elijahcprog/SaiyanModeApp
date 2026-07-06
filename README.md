@@ -1,204 +1,138 @@
 # 🐉 SaiyanMode
 
+A modern Android fitness tracking app built with **Kotlin** and **Jetpack Compose** — track workouts, monitor progress, and build consistent training habits with a clean, performant UI.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+
+---
+
 ## Overview
 
-SaiyanMode is a **modern Android fitness tracking application** built using **Kotlin and Jetpack Compose**, designed to help users track workouts, monitor progress, and build consistent training habits. The app focuses on a clean, high-performance UI with modular architecture and scalable components suitable for real-world production use.
+SaiyanMode helps users log workouts, track progress over time, and stay consistent with their training. It's built with a modular MVVM architecture designed to scale as new features are added — with an emphasis on clean UI, reactive state, and reusable components.
 
-It includes workout tracking, history logging, progress monitoring, notifications, and a structured navigation system designed for extensibility.
+## Screenshots
 
----
+<!-- Add screenshots or a demo GIF here, e.g.: -->
+<!-- <p align="center"><img src="docs/screenshots/home.png" width="250" /></p> -->
 
-## 🚀 Tech Stack
+## Features
 
-* **Language:** Kotlin
-* **UI:** Jetpack Compose
-* **Architecture:** MVVM (Model–View–ViewModel)
-* **State Management:** StateFlow / LiveData (depending on implementation)
-* **Navigation:** Jetpack Navigation Compose
-* **Asynchronous Programming:** Kotlin Coroutines
-* **Storage:** Room Database (local persistence)
-* **IDE:** Android Studio
-* **Build Tool:** Gradle (Kotlin DSL or Groovy)
+**Workout System**
+- Create and manage workouts
+- Active workout tracking screen
+- Structured exercise sessions
 
----
+**Progress Tracking**
+- Visual progress monitoring
+- Workout history log
+- Performance trends over time
 
-## ⚡ Features
+**Notifications**
+- Workout reminders
+- Notification permission handling
 
-### 🏋️ Workout System
+**Navigation & UI**
+- Bottom navigation bar
+- Custom Saiyan-themed top bar
+- Reusable components: `PrimaryButton`, `SaiyanCard`
 
-* Create and manage workouts
-* Active workout tracking screen
-* Structured exercise sessions
+**Settings**
+- App configuration and user preferences
 
-### 📊 Progress Tracking
+## Tech Stack
 
-* Visual progress monitoring
-* Workout history screen
-* Performance tracking over time
+| Layer | Choice |
+|---|---|
+| Language | Kotlin |
+| UI | Jetpack Compose |
+| Architecture | MVVM |
+| State | StateFlow / LiveData |
+| Navigation | Jetpack Navigation Compose |
+| Concurrency | Kotlin Coroutines |
+| Persistence | Room Database |
+| Build | Gradle (Kotlin DSL) |
 
-### 🔔 Notifications
-
-* Workout reminders
-* Notification permission handling
-
-### 🧭 Navigation & UI
-
-* Bottom navigation bar
-* Custom top bar (Saiyan-themed UI components)
-* Reusable UI components:
-
-  * PrimaryButton
-  * SaiyanCard
-  * Themed screens and layouts
-
-### ⚙️ Settings
-
-* App configuration options
-* User preferences management
-
----
-
-## 🧱 Architecture
-
-SaiyanMode follows a **modular MVVM architecture**:
+## Architecture
 
 ```
-UI Layer (Jetpack Compose Screens)
-        ↓
-ViewModel Layer (State + Logic)
-        ↓
-Domain Layer (Business Logic)
-        ↓
-Data Layer (Repositories + Room DB)
+UI (Compose Screens) → ViewModel (State + Logic) → Domain (Business Logic) → Data (Repositories + Room DB)
 ```
 
-### Key Design Principles
+Key principles: separation of concerns, stateless UI where possible, reactive state via Flow/LiveData, and a scalable screen-based structure.
 
-* Separation of concerns
-* Stateless UI components where possible
-* Reactive state updates using Flow/LiveData
-* Scalable screen-based architecture
-
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 SaiyanModeApp/
-│
-├── app/
-│   ├── ui/
-│   │   ├── screens/
-│   │   │   ├── ActiveWorkoutScreen.kt
-│   │   │   ├── WorkoutHistoryScreen.kt
-│   │   │   ├── ProgressScreen.kt
-│   │   │   ├── SettingsScreen.kt
-│   │   │   ├── NotificationPermissionScreen.kt
-│   │   │
-│   │   ├── components/
-│   │   │   ├── SaiyanTopBar.kt
-│   │   │   ├── BottomNavBar.kt
-│   │   │   ├── PrimaryButton.kt
-│   │   │   ├── SaiyanCard.kt
-│   │
-│   ├── viewmodel/
-│   ├── data/
-│   │   ├── repository/
-│   │   ├── local/
-│   │   ├── model/
-│   │
-│   ├── navigation/
-│   ├── MainActivity.kt
+└── app/
+    ├── ui/
+    │   ├── screens/
+    │   │   ├── ActiveWorkoutScreen.kt
+    │   │   ├── WorkoutHistoryScreen.kt
+    │   │   ├── ProgressScreen.kt
+    │   │   ├── SettingsScreen.kt
+    │   │   └── NotificationPermissionScreen.kt
+    │   └── components/
+    │       ├── SaiyanTopBar.kt
+    │       ├── BottomNavBar.kt
+    │       ├── PrimaryButton.kt
+    │       └── SaiyanCard.kt
+    ├── viewmodel/
+    ├── data/
+    │   ├── repository/
+    │   ├── local/
+    │   └── model/
+    ├── navigation/
+    └── MainActivity.kt
 ```
 
----
-
-## 🛠️ Installation & Setup
-
-### 1. Clone the repository
+## Getting Started
 
 ```bash
 git clone https://github.com/elijahcprog/SaiyanModeApp.git
 cd SaiyanModeApp
-```
-
-### 2. Open in Android Studio
-
-* Open Android Studio
-* Select **“Open an Existing Project”**
-* Choose the cloned folder
-
-### 3. Sync dependencies
-
-```bash
 ./gradlew build
 ```
 
-### 4. Run the app
+Open in Android Studio, connect an emulator or device, and hit **Run ▶**.
 
-* Connect an emulator or Android device
-* Click **Run ▶**
-
----
-
-## 📱 Usage
-
-Once installed:
+## Usage
 
 1. Launch the app
-2. Create or start an active workout session
+2. Start an active workout session
 3. Track exercises in real time
-4. View progress in the Progress screen
-5. Review past sessions in Workout History
+4. Review progress in the Progress screen
+5. Browse past sessions in Workout History
 6. Configure preferences in Settings
 
----
+## Roadmap
 
-## 🧪 Planned Improvements
+- [ ] Cloud sync (Firebase / backend API)
+- [ ] Social workout sharing
+- [ ] Advanced analytics dashboard
+- [ ] AI-generated workout recommendations
+- [ ] Gamification (XP, levels, achievements)
+- [ ] Offline-first optimizations
 
-* Cloud sync (Firebase / backend API)
-* Social workout sharing
-* Advanced analytics dashboard
-* AI-generated workout recommendations
-* Gamification system (levels, XP, achievements)
-* Offline-first data optimisation improvements
+## Contributing
 
----
+Contributions are welcome — fork the repo, create a feature branch, and open a PR:
 
-## 🤝 Contributing
+```bash
+git checkout -b feature/your-feature
+git commit -m "Add feature"
+git push origin feature/your-feature
+```
 
-Contributions are welcome.
+## License
 
-### Workflow:
+MIT — free to use, modify, and distribute.
 
-1. Fork repository
-2. Create feature branch:
-
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-3. Commit changes:
-
-   ```bash
-   git commit -m "Add feature"
-   ```
-4. Push branch:
-
-   ```bash
-   git push origin feature/your-feature
-   ```
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — free to use, modify, and distribute.
-
----
-
-## 👤 Author
+## Author
 
 **Elijah C**
-Computer Science Student | Android Developer
-Focus: Mobile development, AI systems, and cybersecurity
+Computer Science Student · Android Developer
+Focus: mobile development, AI systems, cybersecurity
